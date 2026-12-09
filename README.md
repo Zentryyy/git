@@ -1,56 +1,46 @@
 <div align="center">
 
-# Git projekt
+# 🚀 Git projekt
 
-### Egy egyszerű, átlátható és folyamatosan fejlesztett projekt
-
-<p>
-  <img src="https://img.shields.io/badge/status-active-success?style=for-the-badge" alt="Projekt állapota">
-  <img src="https://img.shields.io/badge/version-1.0.0-blue?style=for-the-badge" alt="Verzió">
-  <img src="https://img.shields.io/badge/license-MIT-purple?style=for-the-badge" alt="Licenc">
-</p>
+### Modern, átlátható és folyamatosan fejlesztett projekt
 
 <p>
-  <a href="#-a-projektről">A projektről</a> •
-  <a href="#-funkciók">Funkciók</a> •
-  <a href="#-telepítés">Telepítés</a> •
-  <a href="#-használat">Használat</a> •
-  <a href="#-szerző">Szerző</a>
+  <img src="https://img.shields.io/badge/status-fejlesztés_alatt-orange?style=for-the-badge" alt="Projekt állapota">
+  <img src="https://img.shields.io/badge/GitHub-Zentryyy-181717?style=for-the-badge&logo=github" alt="GitHub">
+  <img src="https://img.shields.io/badge/license-iskolai_projekt-blue?style=for-the-badge" alt="Licenc">
 </p>
 
 </div>
 
 ---
 
-## 📌 A projektről
+## 📖 A projektről
 
-Ez a repository egy iskolai/projektmunka céljából létrehozott Git-projektet tartalmaz.
+Ez a repository **Sziderisz Panajotisz** saját projektje, amely Git és GitHub használatával készült.
 
-A projekt célja, hogy bemutassa a verziókezelés alapjait, a Git használatát, valamint a GitHub segítségével történő projektmegosztást és együttműködést.
+A projekt célja egy rendezett, könnyen kezelhető és továbbfejleszthető alkalmazás létrehozása. A fejlesztés során a verziókezelés, a fájlok rendszerezése és a GitHubra történő feltöltés is fontos szerepet kap.
 
 ---
 
-## ✨ Funkciók
+## ✨ Főbb funkciók
 
-- Átlátható projektstruktúra
+- Átlátható és rendezett projektfelépítés
 - Git verziókezelés
 - GitHub repository használata
-- Folyamatosan bővíthető kódbázis
-- Egyszerű telepítés és használat
-- Dokumentált fejlesztési folyamat
+- Folyamatos fejleszthetőség
+- Egyszerűen bővíthető fájlszerkezet
+- Saját fejlesztésű projekt
 
 ---
 
 ## 🛠️ Használt technológiák
 
-| Technológia | Felhasználás |
+| Technológia | Szerepe |
 |---|---|
 | Git | Verziókezelés |
-| GitHub | Online repository és projektmegosztás |
-| PowerShell | Parancssoros kezelés |
+| GitHub | Online tárolás és megosztás |
+| PowerShell | Parancssoros Git-kezelés |
 | Markdown | Dokumentáció |
-
-> A projekt további technológiákkal is bővíthető a fejlesztés során.
 
 ---
 
@@ -58,6 +48,6 @@ A projekt célja, hogy bemutassa a verziókezelés alapjait, a Git használatát
 
 ```text
 git/
-├── .git/
 ├── README.md
-└── projektfájlok
+├── projektfájlok
+└── további mappák és fájlok
